@@ -3,6 +3,7 @@ import { useState, useEffect } from 'react'
 const LINKS = [
   { href: '#hero', label: 'Ana Sayfa' },
   { href: '#gallery', label: 'Fotoğraflar' },
+  { href: '#letter', label: 'Mektup' },
   { href: '#quiz', label: 'Test' },
 ]
 

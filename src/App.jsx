@@ -3,6 +3,7 @@ import './App.css'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Gallery from './components/Gallery'
+import Letter from './components/Letter'
 import Quiz from './components/Quiz'
 
 export default function App() {
@@ -15,6 +16,7 @@ export default function App() {
     if (playing) {
       audio.pause()
     } else {
+      audio.volume = 0.55
       audio.play().catch(() => {})
     }
     setPlaying(p => !p)
@@ -25,8 +27,9 @@ export default function App() {
       <Navbar />
       <Hero />
       <Gallery />
+      <Letter />
       <Quiz />
-      <audio ref={audioRef} src="/lovesong.mp3" loop />
+      <audio ref={audioRef} src="/lovesong.mp3" loop preload="auto" />
       <button
         className={`music-btn${playing ? ' playing' : ''}`}
         onClick={toggleMusic}

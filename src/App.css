@@ -321,6 +321,50 @@
   text-align: center;
 }
 
+/* ── Letter section ── */
+.letter-section {
+  background: linear-gradient(180deg, #1a0010 0%, #0d000a 100%);
+  color: #f5e6eb;
+}
+.letter-inner {
+  max-width: 860px;
+}
+.letter-paper {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,179,200,0.24);
+  border-radius: 18px;
+  padding: clamp(28px, 5vw, 54px);
+  box-shadow: 0 18px 48px rgba(0,0,0,0.34);
+}
+.letter-paper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-top: 3px solid rgba(255,107,157,0.42);
+  pointer-events: none;
+}
+.letter-paper p {
+  position: relative;
+  color: #f3d7df;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.02rem, 2vw, 1.22rem);
+  line-height: 1.9;
+  margin-bottom: 22px;
+}
+.letter-greeting {
+  color: #fff5f7;
+  font-size: clamp(1.3rem, 3vw, 1.75rem) !important;
+  margin-bottom: 18px !important;
+}
+.letter-signature {
+  color: #ffb3c8 !important;
+  font-style: italic;
+  margin: 30px 0 0 !important;
+  text-align: right;
+}
+
 /* ── Video section ── */
 .video-section {
   background: linear-gradient(180deg, #1a0010 0%, #0d000a 100%);
