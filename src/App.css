@@ -740,6 +740,18 @@
   box-shadow: 0 4px 16px rgba(233,30,99,0.4);
 }
 .modal-btn:hover { transform: scale(1.05); }
+.modal-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.modal-btn-secondary {
+  background: rgba(255,107,157,0.1);
+  border: 1px solid rgba(255,107,157,0.35);
+  color: #ffb3c8;
+  box-shadow: none;
+}
 
 /* Contract */
 .contract-card { padding: 28px; }

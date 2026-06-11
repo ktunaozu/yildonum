@@ -18,6 +18,21 @@ function RevealModal({ message, onClose }) {
   )
 }
 
+function ChoiceModal({ message, onClose }) {
+  return (
+    <div className="modal-overlay" onClick={onClose}>
+      <div className="modal-box" onClick={e => e.stopPropagation()}>
+        <div className="modal-heart">♥</div>
+        <p className="modal-message">{message}</p>
+        <div className="modal-actions">
+          <button className="modal-btn" onClick={onClose}>Evet</button>
+          <button className="modal-btn modal-btn-secondary" onClick={onClose}>Hayır</button>
+        </div>
+      </div>
+    </div>
+  )
+}
+
 function ProgressBar({ current, total }) {
   return (
     <div className="quiz-progress">
@@ -166,6 +181,7 @@ function Contract() {
   const [done, setDone] = useState(false)
   const [signing, setSigning] = useState(false)
   const [pdfUrl, setPdfUrl] = useState(null)
+  const [showDinnerAsk, setShowDinnerAsk] = useState(false)
 
   const handleSign = async () => {
     if (!sigRef.current || sigRef.current.isEmpty()) return
@@ -201,6 +217,7 @@ function Contract() {
 
     setSigning(false)
     setDone(true)
+    setShowDinnerAsk(true)
   }
 
   const handleDownload = () => {
@@ -214,18 +231,26 @@ function Contract() {
 
   if (done) {
     return (
-      <div className="q-card contract-done">
-        <div className="contract-done-icon">🎉</div>
-        <h2 className="contract-done-title">Sözleşme İmzalandı!</h2>
-        <p className="contract-done-text">
-          1 yıl daha uzatıldı. Seninle geçen her gün bir armağan. ♥
-        </p>
-        {pdfUrl && (
-          <button className="contract-download-btn" onClick={handleDownload}>
-            İmzalı Sözleşmeyi İndir
-          </button>
+      <>
+        <div className="q-card contract-done">
+          <div className="contract-done-icon">🎉</div>
+          <h2 className="contract-done-title">Sözleşme İmzalandı!</h2>
+          <p className="contract-done-text">
+            1 yıl daha uzatıldı. Seninle geçen her gün bir armağan. ♥
+          </p>
+          {pdfUrl && (
+            <button className="contract-download-btn" onClick={handleDownload}>
+              İmzalı Sözleşmeyi İndir
+            </button>
+          )}
+        </div>
+        {showDinnerAsk && (
+          <ChoiceModal
+            message="Birazdan lahmacun yiyelim mi Hayatım"
+            onClose={() => setShowDinnerAsk(false)}
+          />
         )}
-      </div>
+      </>
     )
   }
 
