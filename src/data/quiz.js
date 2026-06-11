@@ -1,0 +1,65 @@
+export const QUESTIONS = [
+  {
+    id: 1,
+    type: 'multiple-choice',
+    text: 'İlk buluşmamızda nereye gittik?',
+    options: ['Pause', 'Çamlık Park', 'Bahçeşehir', 'About'],
+    correctIndex: 2,
+  },
+  {
+    id: 2,
+    type: 'input',
+    text: 'Sana ilk ne zaman "seni seviyorum" dedim?',
+    correctAnswer: '27 Mayıs',
+  },
+  {
+    id: 3,
+    type: 'multiple-choice',
+    text: 'Birlikte izlediğimiz ilk film hangisiydi?',
+    options: ['Çocuğun Rüyası', 'İyi Geceler Anne', 'Son Durak', 'Silahlar'],
+    correctIndex: 2,
+  },
+  {
+    id: 4,
+    type: 'multiple-choice',
+    text: 'En sevdiğim yemek nedir?',
+    options: ['Yaprak Sarması', 'Patlıcan Közlemesi', 'Hamburger', 'Kebap'],
+    correctIndex: 2,
+    specialMessage: "Seninki bence sarma ama BEST'IN Keşkek.",
+  },
+  {
+    id: 5,
+    type: 'input-reveal',
+    text: 'Beni gördüğünde aklından ilk ne geçti?',
+    reveal: 'Benim aklımdan geçen ilk düşünce: bu kız ne kadar uzun ve ne kadar güzeldi',
+  },
+  {
+    id: 6,
+    type: 'input-reveal',
+    text: 'Seni en çok hangi huyum güldürüyor?',
+    reveal: 'Senin sürekli sevecen ve tatlı düşünüyor olman beni çok mutlu ediyor, sürekli pozitifsin, bu pozitiflik hiç negatifliğe eğrilmesin aşkım benim.',
+  },
+  {
+    id: 7,
+    type: 'input-reveal',
+    text: 'Benim en çok neyime sinir oluyorsun?',
+    reveal: 'Benim sinir olduğum bir şey yok fakat bazen benim yüzümden kırılıyorsun ve bazen bu durumu söylemiyorsun, o sırada kalbim cidden çok kırılıyor :(',
+  },
+  {
+    id: 8,
+    type: 'input-reveal',
+    text: 'Şimdiye kadar gittiğimiz en güzel yer neresiydi?',
+    reveal: 'Bosna senin evin',
+  },
+  {
+    id: 9,
+    type: 'input-reveal',
+    text: 'Benimle en büyük hayalin nedir?',
+    reveal: 'İleride evlenip seninle güzel bir hayatımızın olması, güzel işlerimizin olmasını istiyorum',
+  },
+  {
+    id: 10,
+    type: 'contract',
+    text: '1. Yıl Sevgili Sözleşmesi',
+  },
+]
